@@ -1,8 +1,5 @@
-yt-dlp==2024.8.6
-openai-whisper==20240930
-aiofiles==24.1.0
-youtube-transcript-api==0.6.2
-pytube==15.0.0
-tqdm==4.66.5
-requests==2.32.3
-beautifulsoup4==4.12.3
+yt-dlp>=2026.0.0
+openai-whisper>=20250625
+youtube-transcript-api>=1.0.0
+requests>=2.32.0
+beautifulsoup4>=4.12.0
